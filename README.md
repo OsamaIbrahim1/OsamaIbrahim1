@@ -149,13 +149,6 @@ Built the REST API (NestJS, MySQL) for authentication, products, reports, compan
 | **SyncBoard** | A real-time collaborative board | Planned |
 | **Deployment** | Putting every project online with CI/CD | In progress |
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=OsamaIbrahim1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OsamaIbrahim1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages">
-</p>
-
 ## 🎓 Education and certificates
 
 - Bachelor of Computers and Information, Menofia University (2020 - 2024), graduation project grade A+
